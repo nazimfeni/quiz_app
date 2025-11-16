@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>JavaScript Quiz App — Multiple Choice</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="card" role="main">
+      <header>
+        <h1>JavaScript Quiz — Multiple Choice</h1>
+        <div class="meta">
+          <div class="progress" aria-hidden="true">
+            <i id="progressBar"></i>
+          </div>
+          <small id="metaText"
+            >Question <strong id="qIndex">1</strong> of
+            <span id="qTotal">1</span></small
+          >
+        </div>
+      </header>
+
+      <section id="quizArea">
+        <!-- Question + options inserted here by JS -->
+        <div id="question" class="question">Loading...</div>
+        <div id="options" class="options" role="list"></div>
+
+        <div class="controls">
+          <div>
+            <button id="prevBtn" class="btn ghost" type="button">
+              ◀ Previous
+            </button>
+            <button id="nextBtn" class="btn" type="button">Next ▶</button>
+          </div>
+          <div>
+            <small id="scoreLive">Score: 0</small>
+          </div>
+        </div>
+      </section>
+
+      <section id="resultArea" hidden>
+        <div class="score-board">
+          <h2 id="finalMsg">You finished!</h2>
+          <p id="finalScore">Score: 0 / 0</p>
+          <p id="percent">0%</p>
+          <div style="margin-top: 12px">
+            <button id="restartBtn" class="btn">Restart Quiz</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="srcipt.js"></script>
+  </body>
+</html>
